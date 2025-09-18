@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Output files
+*.csv
+*.xlsx
+
+# Selenium driver binaries
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+
+# Temporary files
+*.tmp
+*.swp
